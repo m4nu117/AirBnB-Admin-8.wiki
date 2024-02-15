@@ -3,9 +3,9 @@ Modelo conceptual
 * [Modelo conceptual](Modeloconceptual)
 ----
 Analisis
-** [Requerimientos](Requerimientos)
+* [Requerimientos](Requerimientos)
 * [Casos de uso](Casosdeuso)
 * [Herramientas de usuario](Herramientasdeusuario)
 ----
 Diseño UML de la solución
-** [Diseño UML de la solución](DiseñoUMLdelasolución)
+* [Diseño UML de la solución](DiseñoUMLdelasolución)
