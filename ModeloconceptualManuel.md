@@ -1,3 +1,5 @@
+![Modelo-Conceptual](https://github.com/m4nu117/Ing-Software2-Grupo-8/assets/117242039/6f7c02c5-b688-473a-8a23-501166476149)
+
 | Concepto       | Descripción                                               | Observaciones                                                                      |
 |----------------|-----------------------------------------------------------|------------------------------------------------------------------------------------|
 | Propiedad      | Representa una propiedad que se puede alquilar.          | Contiene información sobre la propiedad, como ciudad, barrio, tipo, etc.          |
