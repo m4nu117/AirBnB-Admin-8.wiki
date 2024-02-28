@@ -13,7 +13,7 @@
 
 Modelo Conceptual 2
 
-![Modelo-Conceptual](https://github.com/m4nu117/Ing-Software2-Grupo-8/assets/117242039/6f7c02c5-b688-473a-8a23-501166476149)
+![Modelo Conceptual](https://github.com/m4nu117/Ing-Software2-Grupo-8/assets/117242039/fa64db6c-45b5-49aa-98c1-0a908c27ef4a)
 
 | Concepto       | Descripción                                               | Observaciones                                                                      |
 |----------------|-----------------------------------------------------------|------------------------------------------------------------------------------------|
