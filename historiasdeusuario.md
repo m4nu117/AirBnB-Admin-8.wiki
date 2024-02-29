@@ -17,7 +17,7 @@
 | HU014  | Crear pantalla principal de administradores  | crea la pantalla donde el administrador tendrá las siguientes opciones: generar reporte de pagos (por cada propietario) lista de inmuebles en espera para ser verificados, detalle de las propiedades. |  |
 | HU015  | Crear pantalla de inmuebles | crea pantalla donde se le muestran al admin los inmuebles ordenados por dirección, y se muestra la primera foto subida, y el valor actual del alquiler, el estado del mismo (alquilado, disponible, reservado) |  |
 | HU016  | Crear pantalla de detalle del inmueble | al hacer clic en una propiedad se presenta una ventana donde el admin ve la cantidad de veces que se ha alquilado y tiene la botones de "pausar inmueble" y "eliminar inmueble" también "cambiar estado del inmueble" |  |  
-| HU016  | Crear pantalla de detalle de revisión de inmueble | pantalla donde se muestran los inmuebles pendientes de revisión, con la información, dirección, tipo inmueble, numero de habitaciones, avaluó comercial, numero de baños fotos, tiene botón de aceptar o rechazar, si es aceptar se calcula el valor por noche como: a*0.00n+a*0.000b donde "a" es el avaluó del inmueble, "n" es el numero de habitaciones y "b" es el numero de baños. |  | 
+| HU016  | Crear pantalla de detalle de revisión de inmueble | pantalla donde se muestran los inmuebles pendientes de revisión, con la información, dirección, tipo inmueble, numero de habitaciones, avaluó comercial, numero de baños fotos, tiene botón de aceptar o rechazar, si es aceptar se calcula el valor por noche como: a*0.000n+a*0.000b donde "a" es el avaluó del inmueble, "n" es el numero de habitaciones y "b" es el numero de baños. |  | 
 
 
 
