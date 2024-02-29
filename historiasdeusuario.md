@@ -10,7 +10,13 @@
 | HU007  | Crear tabla administrado | crea la tabla inmuebles donde se guardarán los datos del administrador y la relaciona con la tabla de inmueble  |  |
 | HU008  | Crear tabla pantalla de inicio de sesión | Crear la pantalla de inicio de sesión, donde tendrá la opción de seleccionar tipo de usuario (admin o propietario) ingresar el nombre de usuario y la contraseña, botón de iniciar y mensaje de error en caso de que las credenciales no sean correctas  |  |
 | HU009  | Crear pantalla de propietario | crea pantalla para propietarios donde tiene botones de publicar o borrar inmueble, ver pagos recibidos y ver el estado actual de sus inmuebles.|  |
-| HU010  | Crear pantalla de inmuebles | crea pantalla donde se muestren los inmuebles ordenados por dirección, y se muestra la primera foto subida, y el valor actual del alquiler  |  |
-| HU011  | Crear pantalla de detalle de inmueble | se requiere que al dar click a un inmueble, sobre su foto, salga una pequeña ventana emergente donde muestre el estado actual de ese inmueble (alquilado, reservado o disponible) y la cantidad de veces que se ha alquilado. (ventana solo informativa)   |  |
-| HU012  | Crear    | crea la tabla inmuebles donde se guardarán los detalles de pago y la relaciona con la tabla de reserva  |  |
+| HU010  | Crear pantalla de inmueblesProp | crea pantalla donde se muestren los inmuebles ordenados por dirección, y se muestra la primera foto subida, y el valor actual del alquiler solo se le muestran al propietario sus propios inmuebles  |  |
+| HU011  | Crear pantalla de detalle de inmueble | se requiere que al dar clic a un inmueble, sobre su foto, salga una pequeña ventana emergente donde muestre el estado actual de ese inmueble (alquilado, reservado o disponible) y la cantidad de veces que se ha alquilado. (ventana solo informativa) |  |
+| HU012  | Crear pantalla de subir inmueble   | crea la pantalla para publicar un inmueble, con los campos, de dirección, barrio, ciudad, avaluó comercial, numero de habitaciones, numero de baños, campo para adjuntar archivos PNG, JPEG y requerir mínimo 2 fotos. una vez finalizado se le indica al propietario por mensaje de pantalla que la solicitud está en revisión|  |
+| HU013  | Crear pantalla de reporte de pagos recibidos  | crea la pantalla donde el propietario verá una lista de los pagos recibidos en el ultimo año, muestra, fecha, monto del pago, dirección del inmueble alquilado y le índica si tuvo bono por alquilar más de 10 veces sus inmuebles ese inmueble . |  |
+| HU014  | Crear pantalla principal de administradores  | crea la pantalla donde el administrador tendrá las siguientes opciones: generar reporte de pagos (por cada propietario) lista de inmuebles en espera para ser verificados, detalle de las propiedades. |  |
+| HU015  | Crear pantalla de inmuebles | crea pantalla donde se le muestran al admin los inmuebles ordenados por dirección, y se muestra la primera foto subida, y el valor actual del alquiler, el estado del mismo (alquilado, disponible, reservado) |  |
+| HU016  | Crear pantalla de detalle del inmueble | al hacer clic en una propiedad se presenta una ventana donde el admin ve la cantidad de veces que se ha alquilado y tiene la botones de "pausar inmueble" y "eliminar inmueble" también "cambiar estado del inmueble" |  |  
+
+
 
