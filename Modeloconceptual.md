@@ -1,17 +1,4 @@
 
-![model 02](https://github.com/m4nu117/Ing-Software2-Grupo-8/assets/151095668/bda468f6-78e3-4581-af61-d6d02317176d)
-
-
-| Concepto      | Descripción                                    | Observaciones                                    |
-| ------------- | ---------------------------------------------- | ------------------------------------------------ |
-| Inmueble      | Propiedad o predio que se alquilará           | N/A                                              |
-| Propietario   | Persona en posesión del predio                | Crea la publicación                              |
-| Administrador | Persona que administra los inmuebles publicados|                                                  |
-| Avaluo        | Valor actual de la propiedad                   | Determinado por las administraciones o gobiernos|
-| Precio alquiler | Valor cobrado por cada noche                 |                                                  |
-
-
-Modelo Conceptual 2
 
 ![Modelo Conceptual](https://github.com/m4nu117/Ing-Software2-Grupo-8/assets/117242039/fa64db6c-45b5-49aa-98c1-0a908c27ef4a)
 
