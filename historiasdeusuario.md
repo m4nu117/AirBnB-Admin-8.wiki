@@ -18,3 +18,9 @@ ___ Manuel Tabel 2 User Histories
 | [HU013](HU013)  | Generación de reportes de pagos recibidos              | Como propietario, necesito acceder a una funcionalidad que me permita generar un reporte de los pagos recibidos en el último año, mostrando la fecha, el monto del pago, la dirección del inmueble alquilado y si se aplicó algún bono por acumulación de reservas exitosas. Este reporte me ayuda a mantener un registro detallado de los ingresos generados por mis propiedades.                                                                                                                                               | Desarrollador |
 | [HU014](HU014)  | Interfaz de gestión de administrador                   | Como administrador, deseo una interfaz que me permita gestionar las propiedades registradas por los propietarios, lo que incluye la aprobación o rechazo de nuevas propiedades, la modificación del precio y el estado de las mismas, y la visualización detallada de cada propiedad. Esta interfaz facilitará la administración eficiente de las propiedades disponibles en la plataforma.                                                                                                       | Desarrollador |
 | [HU015](HU015)  | Detalle de revisión de inmueble                        | Como administrador, al revisar una propiedad pendiente de aprobación, necesito ver detalles completos de la propiedad, incluyendo dirección, tipo de inmueble, número de habitaciones, valor comercial, número de baños, fotos y opciones para aceptar o rechazar la propiedad. Además, el sistema deberá calcular el valor por noche basado en el valor comercial, el número de habitaciones y el número de baños.                                                               | Desarrollador |
+| HU016  | Creación de usuario y contraseña | Como usuario nuevo, deseo poder crear mi usuario y contraseña en la plataforma proporcionando datos relevantes | Desarrollador |
+
+
+
+
+
