@@ -1,5 +1,5 @@
-| No. de Daily | Fecha       | Hora   | Avance o Anotación              | Evidencias  |
-|--------------|-------------|--------|---------------------------------|-------------|
-| 1            | 2024-04-04  | 20:00 |                                  | **Lo que hizo:** xxxx. <br> **Lo que se esta haciendo.** xxxxxxx. <br> **Lo que hará:** xxxxxx. <br> |
-| 2            | 2024-04-04  | 20:00 |                                  | **Lo que hizo:** xxxx. <br> **Lo que se esta haciendo.** xxxxxxx. <br> **Lo que hará:** xxxxxx. <br> |
-| 3            | 2024-04-04  | 20:00 |                                  | **Lo que hizo:** xxxx. <br> **Lo que se esta haciendo.** xxxxxxx. <br> **Lo que hará:** xxxxxx. <br> |
+| No. Daily | Fecha       | Hora   | Anotación                     | Evidencias  |
+|-----------|-------------|--------|-------------------------------|-------------|
+| 1         | 2024-04-04  | 10:00  | En proceso de creación de fachada, estudio de criterios e historia de usuario | [Daily 1 PDF](https://github.com/m4nu117/AirBnB-Admin---Group-8/files/14878953/Daily.AirBnB.pdf) |
+
+
