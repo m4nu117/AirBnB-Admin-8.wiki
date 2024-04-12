@@ -15,3 +15,5 @@ BackLog
 ---
 Sprint 1
 * [Daily1](Daily1)
+* [Daily2](Daily2)
+* [Daily3](Daily3)
