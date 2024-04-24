@@ -19,4 +19,4 @@ Sprint 1
 * [Daily3](Daily3)
 * [Daily4](Daily4)
 * [Daily5](Daily5)
-* [Daily6](Daily6)
+* [ReviewSprint1](ReviewSprint1)
