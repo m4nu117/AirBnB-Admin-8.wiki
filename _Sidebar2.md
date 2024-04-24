@@ -14,9 +14,6 @@ BackLog
 * [Backlog](Backlog)
 ---
 Sprint 1
-* [Daily1](Daily1)
-* [Daily2](Daily2)
-* [Daily3](Daily3)
-* [Daily4](Daily4)
-* [Daily5](Daily5)
+
+* [Dailys](Dailys)
 * [ReviewSprint1](ReviewSprint1)
