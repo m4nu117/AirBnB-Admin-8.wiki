@@ -1,5 +1,5 @@
 Documentación y proceso del Sprint 1, correspondiente a la historia de usuario HU001
-[Daily AirBnB (2).pdf](https://github.com/m4nu117/AirBnB-Admin-8/files/15172691/Daily.AirBnB.2.pdf)
+[Daily AirBnB Sprint 1.pdf](https://github.com/m4nu117/AirBnB-Admin-8/files/15172841/Daily.AirBnB.Sprint.1.pdf)
 
 
 
