@@ -17,3 +17,9 @@ Sprint 1
 
 * [Dailys](Dailys)
 * [ReviewSprint1](ReviewSprint1)
+
+----
+Sprint 2
+* [Planning](Planning)
+* [Dailys](Dailys)
+---
