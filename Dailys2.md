@@ -14,5 +14,5 @@ Documentación y proceso del Sprint 2, correspondiente a la historia de usuario 
 | 8     | 19/05/2024  | Correccion de lista, integracion y coexion de Front y BackEnd . | ![Captura de pantalla 2024-05-26 230105](https://github.com/m4nu117/AirBnB-Admin-8/assets/117242039/6dd35700-4fac-4a61-a2bc-193a2c34ea39)|
 | 9     | 21/05/2024  | Creacion de Registrar nueva propiedad, finalizado el Sprint 1 | ![image](https://github.com/m4nu117/AirBnB-Admin-8/assets/117242039/0f23ae65-ccc7-4d83-bfcd-446f7219d039)|
 | 10     | 23/05/2024  | Codificacion y estructuracion de Visual Code para reciclar codigo y hacerlo mas estable con SonarLint|![image](https://github.com/m4nu117/AirBnB-Admin-8/assets/117242039/a5d51162-f186-4cb1-992f-8eaf9cfb0a91)|
-| 11     | 26/05/2024  |  | ![image](https://github.com/m4nu117/AirBnB-Admin-8/assets/117242039/0a13a4f9-25a1-4069-9ec9-081ff8269681)|
-
+| 11     | 26/05/2024  | Se finaliza y enlaza backend con front, la lista creada en el front es local para pruebas y presenta errores algunas entidades| ![image](https://github.com/m4nu117/AirBnB-Admin-8/assets/117242039/0a13a4f9-25a1-4069-9ec9-081ff8269681)|
+| 12     | 28/05/2024  | Se desvincula la base de datos de PgAdmin y se hacen pruebas con local, se pregunta al profesor, ya que recibe el id, pero no llegan los datos del mismo |![image](https://github.com/m4nu117/AirBnB-Admin-8/assets/117242039/36165e9b-0952-4e0c-ab44-acddd3650799) |
