@@ -1,4 +1,4 @@
-Documentación y proceso del Sprint 2, correspondiente a la historia de usuario HU007
+Documentación y proceso del Sprint 2, correspondiente a la historia de usuario HU002
 
 [Daily AirBnB Sprint 2.pdf](https://github.com/m4nu117/AirBnB-Admin-8/files/15342229/Daily.AirBnB.Sprint.2.pdf)
 
